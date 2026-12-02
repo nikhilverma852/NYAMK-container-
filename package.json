@@ -1,0 +1,21 @@
+{
+  "name": "nyamk-container-tracking",
+  "version": "2.0.0",
+  "description": "NYAMK — Global Multi-Carrier Container Tracking Dashboard with Terminal49 v2 Integration",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/node_server.test.js"
+  },
+  "keywords": [
+    "container-tracking",
+    "terminal49",
+    "logistics",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
